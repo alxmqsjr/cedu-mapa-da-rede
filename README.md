@@ -106,7 +106,3 @@ Detalhes técnicos (rota REST, cache, rota de CEP e changelog) estão no [readme
 - Divisas estaduais e contorno do Brasil: malhas territoriais do [IBGE](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3) (qualidade mínima), em `assets/estados-ibge.json` e `assets/brasil-ibge.json`.
 - Mapa base: © [OpenFreeMap](https://openfreemap.org/), © [OpenMapTiles](https://openmaptiles.org/), dados © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright).
 - Ícones dos marcadores: tema Cemaden Educação.
-
-## Licença
-
-[GPL-2.0-or-later](LICENSE).

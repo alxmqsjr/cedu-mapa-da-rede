@@ -93,14 +93,14 @@ npm run build
 Para gerar o `.zip` de uma versão (sem `src/`, `package.json` e demais arquivos de desenvolvimento):
 
 ```bash
-git archive --format=zip --prefix=cedu-mapa-da-rede/ -o cedu-mapa-da-rede-1.4.1.zip HEAD
+git archive --format=zip --prefix=cedu-mapa-da-rede/ -o cedu-mapa-da-rede-1.4.2.zip HEAD
 ```
 
 Detalhes técnicos (rota REST, cache, rota de CEP e changelog) estão no [readme.txt](readme.txt).
 
 ## Créditos
 
-- Desenvolvimento: **[Alexandre Marques](https://github.com/alxmqsjr)**.
+- Desenvolvimento: **[Alexandre Marques](https://alxmqsjr.com.br)**.
 - [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js) (BSD-3-Clause) e [Vue](https://github.com/vuejs/core) (MIT): ver `build/LICENSES.txt`.
 - Sedes municipais: [kelvins/municipios-brasileiros](https://github.com/kelvins/municipios-brasileiros) (MIT), dados do IBGE: ver `data/LICENSE-municipios.txt`.
 - Divisas estaduais e contorno do Brasil: malhas territoriais do [IBGE](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3) (qualidade mínima), em `assets/estados-ibge.json` e `assets/brasil-ibge.json`.

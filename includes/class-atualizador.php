@@ -94,7 +94,7 @@ final class Atualizador {
 			'name'          => 'Cemaden Educação: Mapa da Rede',
 			'slug'          => self::SLUG,
 			'version'       => $release['versao'],
-			'author'        => '<a href="https://github.com/alxmqsjr">Alexandre Marques</a>',
+			'author'        => '<a href="https://alxmqsjr.com.br">Alexandre Marques</a>',
 			'homepage'      => 'https://github.com/' . self::REPOSITORIO,
 			'requires_php'  => '8.0',
 			'requires'      => '6.6',

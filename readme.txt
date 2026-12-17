@@ -2,7 +2,7 @@
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPL-2.0-or-later
 
 Mapa da Rede do Cemaden Educação com MapLibre GL JS, sem dependência do JEO.
@@ -106,7 +106,7 @@ Qualidade (PHPCS com WordPress Coding Standards 3, instalado via Composer fora d
 
 == Créditos ==
 
-* Desenvolvimento: Alexandre Marques (https://github.com/alxmqsjr).
+* Desenvolvimento: Alexandre Marques (https://alxmqsjr.com.br).
 
 * MapLibre GL JS (BSD-3-Clause) e Vue (MIT): ver build/LICENSES.txt.
 * Sedes municipais: kelvins/municipios-brasileiros (MIT), dados do IBGE: ver data/LICENSE-municipios.txt.
@@ -115,6 +115,10 @@ Qualidade (PHPCS com WordPress Coding Standards 3, instalado via Composer fora d
 * Ícones dos marcadores: tema Cemaden Educação.
 
 == Changelog ==
+
+= 1.4.2 =
+* Link do autor passa a ser https://alxmqsjr.com.br (cabeçalho, tela "Ver detalhes" e créditos).
+* Arquivo LICENSE retirado do pacote.
 
 = 1.4.1 =
 * Divisas dos estados mais claras e finas (#8FA8CC, 0,5 a 1 px).

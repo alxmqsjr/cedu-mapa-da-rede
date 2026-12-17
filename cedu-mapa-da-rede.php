@@ -3,11 +3,11 @@
  * Plugin Name:       Cemaden Educação: Mapa da Rede
  * Plugin URI:        https://github.com/alxmqsjr/cedu-mapa-da-rede
  * Description:       Mapa da Rede do Cemaden Educação (ações, inscrições, organizações e atividades da rede) com MapLibre GL JS, sem dependência do JEO.
- * Version:           1.4.1
+ * Version:           1.4.2
  * Requires at least: 6.6
  * Requires PHP:      8.0
  * Author:            Alexandre Marques
- * Author URI:        https://github.com/alxmqsjr
+ * Author URI:        https://alxmqsjr.com.br
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       cedu-mapa-da-rede
@@ -20,7 +20,7 @@ namespace CemadenMapaRede;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSAO  = '1.4.1';
+const VERSAO  = '1.4.2';
 const ARQUIVO = __FILE__;
 const DIR     = __DIR__;
 
